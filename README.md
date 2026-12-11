@@ -43,15 +43,21 @@ Course materials and student portfolio for **Native Mobile Application Developme
 <summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
 <br>
 
-| Project | What is submitted | Page |
-|---|---|---|
-| Freedom Knight | Story Mode, Shadow Guardian boss and inventory (Godot 4.6.3) · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6) · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10) | [Open](proyectos/Gera120312/freedom-knight/README.md) |
-| Politécnico Open World | HUD attack-hint fix (Android/KMP) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161) | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
-| Torre Pixel | Individual Flutter and Flame game, source code included | [Open](proyectos/Gera120312/torre-pixel/README.md) |
+Individual work: contributions to two team games and one game of my own, tested on a physical Android phone (OPPO CPH2791, Android 16).
 
-<img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Shadow Guardian">
-<img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: corrected HUD hint">
-<img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: main menu">
+| Project | What is submitted | Evidence | Page |
+|---|---|---|---|
+| **Freedom Knight**<br><sub>Godot 4.6.3 · team game</sub> | **Story Mode** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), merged through [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12)<br>• 3 chapters with dialogue, the ally Aldric and new goblin enemies<br>• gold, two shops and a potion bag<br>• bosses Grukk, Shadow Guardian and the dragon Ascuarión<br>• fire map with shader-animated lava and an intro *Skip* fix<br><br>**Shadow Guardian and inventory** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), merged through [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)<br>• two-phase boss with a telegraphed shadow wave (Arcade and Boss Rush)<br>• 12-slot backpack, enemy loot and 4 items with attack/defense bonuses<br>• inventory saved with the game | [▶ Video](https://youtu.be/pWk3d_x1iHk)<br>17 screenshots | [Open](proyectos/Gera120312/freedom-knight/README.md) |
+| **Politécnico Open World**<br><sub>Android/KMP · team game</sub> | **HUD attack hint** · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)<br>• the HUD said "hold Y", but **B** attacks and Y opens the menu<br>• corrected the Spanish and English strings<br>• issue, QA matrix and approving review by @EsaulTellez | Before/after screenshots | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
+| **Torre Pixel**<br><sub>Flutter + Flame · individual</sub> | **Tilt-controlled pixel-art platformer**, full source code<br>• accelerometer control with low-pass filter and dead zone<br>• 4 platform types, bats, and a sky that turns from day to space<br>• coin shop with 7 skins, high score and haptics<br>• all sprites drawn in code | [▶ Video](https://youtu.be/3xWv-lUZhpg)<br>10 screenshots | [Open](proyectos/Gera120312/torre-pixel/README.md) |
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="260" loading="lazy" alt="Freedom Knight narrated video"></a><br>▶ <b>Freedom Knight</b> · narrated video (12:13)</td>
+<td align="center" width="33%"><a href="proyectos/Gera120312/politecnico-open-world/README.md"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/miniatura.jpg" width="260" loading="lazy" alt="POW: corrected HUD hint"></a><br><b>POW</b> · HUD after the fix</td>
+<td align="center" width="33%"><a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="260" loading="lazy" alt="Torre Pixel narrated video"></a><br>▶ <b>Torre Pixel</b> · narrated video (2:34)</td>
+</tr>
+</table>
 
 </details>
 

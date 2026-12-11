@@ -43,15 +43,21 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 <summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
 <br>
 
-| Proyecto | Qué se entrega | Ficha |
-|---|---|---|
-| Freedom Knight | Modo historia, jefe Guardián de las Sombras e inventario (Godot 4.6.3) · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6) · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10) | [Ver](proyectos/Gera120312/freedom-knight/README.md) |
-| Politécnico Open World | Corrección del aviso de ataque en el HUD (Android/KMP) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161) | [Ver](proyectos/Gera120312/politecnico-open-world/README.md) |
-| Torre Pixel | Juego individual en Flutter y Flame, con código fuente | [Ver](proyectos/Gera120312/torre-pixel/README.md) |
+Trabajo individual: aportaciones a dos juegos de equipo y un juego propio, probados en un celular Android físico (OPPO CPH2791, Android 16).
 
-<img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Guardián de las Sombras">
-<img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: aviso del HUD corregido">
-<img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: menú principal">
+| Proyecto | Qué se entrega | Evidencia | Ficha |
+|---|---|---|---|
+| **Freedom Knight**<br><sub>Godot 4.6.3 · juego de equipo</sub> | **Modo Historia** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), integrado en el [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12)<br>• 3 capítulos con diálogos, el aliado Aldric y nuevos enemigos duendes<br>• oro, dos tiendas y bolsa de pociones<br>• jefes Grukk, Guardián de las Sombras y el dragón Ascuarión<br>• mapa de fuego con lava animada por shader y arreglo del botón *Saltar*<br><br>**Guardián de las Sombras e inventario** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), integrado en el [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)<br>• jefe de dos fases con onda de sombra anunciada (Arcade y Boss Rush)<br>• mochila de 12 espacios, botín de enemigos y 4 objetos con bonos de ataque y defensa<br>• el inventario se guarda con la partida | [▶ Video](https://youtu.be/pWk3d_x1iHk)<br>17 capturas | [Ver](proyectos/Gera120312/freedom-knight/README.md) |
+| **Politécnico Open World**<br><sub>Android/KMP · juego de equipo</sub> | **Aviso de ataque en el HUD** · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)<br>• el HUD decía "mantén Y", pero **B** ataca y Y abre el menú<br>• corregí los textos en español e inglés<br>• issue, matriz de QA y revisión aprobatoria de @EsaulTellez | Capturas antes y después | [Ver](proyectos/Gera120312/politecnico-open-world/README.md) |
+| **Torre Pixel**<br><sub>Flutter + Flame · individual</sub> | **Plataformas pixel art controlado al inclinar el celular**, con código fuente<br>• control con acelerómetro, filtro paso bajo y zona muerta<br>• 4 tipos de plataforma, murciélagos y cielo que pasa del día al espacio<br>• tienda con 7 aspectos, récord y vibración<br>• todos los sprites dibujados en código | [▶ Video](https://youtu.be/3xWv-lUZhpg)<br>10 capturas | [Ver](proyectos/Gera120312/torre-pixel/README.md) |
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="260" loading="lazy" alt="Video narrado de Freedom Knight"></a><br>▶ <b>Freedom Knight</b> · video narrado (12:13)</td>
+<td align="center" width="33%"><a href="proyectos/Gera120312/politecnico-open-world/README.md"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/miniatura.jpg" width="260" loading="lazy" alt="POW: aviso del HUD corregido"></a><br><b>POW</b> · HUD después de la corrección</td>
+<td align="center" width="33%"><a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="260" loading="lazy" alt="Video narrado de Torre Pixel"></a><br>▶ <b>Torre Pixel</b> · video narrado (2:34)</td>
+</tr>
+</table>
 
 </details>
 
