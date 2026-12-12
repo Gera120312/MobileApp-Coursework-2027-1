@@ -40,33 +40,84 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 </details>
 
 <details>
-<summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
+<summary><b>Gera120312</b> · ⚔️ Freedom Knight · 🏫 POW · 🗼 Torre Pixel</summary>
 <br>
 
-**Trabajo individual** · aportaciones a dos juegos de equipo y un juego propio · probados en un celular Android físico (OPPO CPH2791, Android 16).
+**Trabajo individual:** aportaciones a dos juegos de equipo y un juego propio, probados en un celular Android físico (OPPO CPH2791, Android 16).
 
-| Proyecto | Qué se entrega | Ficha |
-|---|---|---|
-| ⚔️ **Freedom Knight**<br><sub>Godot 4.6.3 · juego de equipo</sub> | **Modo Historia** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), integrado en el [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12)<br>• 3 capítulos con diálogos, el aliado Aldric y nuevos enemigos duendes<br>• oro, dos tiendas y bolsa de pociones<br>• jefes Grukk, Guardián de las Sombras y el dragón Ascuarión<br>• mapa de fuego con lava animada por shader y arreglo del botón *Saltar*<br><br>**Guardián de las Sombras e inventario** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), integrado en el [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)<br>• jefe de dos fases con onda de sombra anunciada (Arcade y Boss Rush)<br>• mochila de 12 espacios, botín de enemigos y 4 objetos con bonos de ataque y defensa<br>• el inventario se guarda con la partida<br><br>▶ [Video narrado (12:13)](https://youtu.be/pWk3d_x1iHk) | [Ver](proyectos/Gera120312/freedom-knight/README.md) |
-| 🏫 **Politécnico Open World**<br><sub>Android/KMP · juego de equipo</sub> | **Aviso de ataque en el HUD** · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)<br>• el HUD decía «mantén Y», pero **B** ataca y Y abre el menú<br>• corregí los textos en español e inglés<br>• issue, matriz de QA y revisión aprobatoria de @EsaulTellez | [Ver](proyectos/Gera120312/politecnico-open-world/README.md) |
-| 🗼 **Torre Pixel**<br><sub>Flutter + Flame · individual</sub> | **Plataformas pixel art controlado al inclinar el celular**, con código fuente<br>• control con acelerómetro, filtro paso bajo y zona muerta<br>• 4 tipos de plataforma, murciélagos y cielo que pasa del día al espacio<br>• tienda con 7 aspectos, récord y vibración<br>• todos los sprites dibujados en código<br><br>▶ [Video narrado (2:34)](https://youtu.be/3xWv-lUZhpg) | [Ver](proyectos/Gera120312/torre-pixel/README.md) |
+### ⚔️ Freedom Knight — Modo Historia, Guardián de las Sombras e inventario
 
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://youtu.be/pWk3d_x1iHk"><img src="proyectos/Gera120312/freedom-knight/docs/img/portada.jpg" width="280" loading="lazy" alt="Freedom Knight: pelea contra el Guardián de las Sombras en el Modo Historia"></a><br>
-<b>⚔️ Freedom Knight</b><br><sub>Pelea contra el Guardián de las Sombras en el Modo Historia · ▶ ver el video</sub>
-</td>
-<td align="center" width="33%">
-<a href="proyectos/Gera120312/politecnico-open-world/README.md"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="280" loading="lazy" alt="POW: el HUD ahora dice pulsa B para atacar"></a><br>
-<b>🏫 Politécnico Open World</b><br><sub>Aviso corregido: «pulsa B para atacar»</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://youtu.be/3xWv-lUZhpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/portada.jpg" width="280" loading="lazy" alt="Torre Pixel: tienda de aspectos, partida y nuevo récord"></a><br>
-<b>🗼 Torre Pixel</b><br><sub>Tienda de aspectos, subida con el acelerómetro y nuevo récord · ▶ ver el video</sub>
-</td>
-</tr>
-</table>
+**Juego de acción en equipo hecho en Godot, para Android** · [Repositorio](https://github.com/gabrielhuav/Freedom-Knight) · [Ficha](proyectos/Gera120312/freedom-knight/README.md)
+
+![Godot](https://img.shields.io/badge/Godot-4.6.3-478CBF?logo=godotengine&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-shader-355570)
+![Android](https://img.shields.io/badge/Android-Google%20Play-3DDC84?logo=android&logoColor=white)
+
+Un caballero enfrenta hordas a lo largo de tres capítulos. Hice dos funciones que ya están en `main`:
+
+- 📖 **Modo Historia** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), integrado en el [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12): 3 capítulos con diálogos, cinemática inicial y el aliado Aldric.
+- 👺 **Nuevos enemigos y jefes:** duendes animados, Grukk, el Guardián de las Sombras y el dragón Ascuarión, que pide refuerzos a mitad de vida.
+- 🪙 **Economía:** oro por cada enemigo, dos tiendas y bolsa de pociones.
+- 🌋 **Mapa de fuego:** lava dibujada con un shader propio (bordes suaves, brillo y brasas) y muros invisibles alrededor.
+- 👻 **Guardián de las Sombras e inventario** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), integrado en el [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2): jefe de dos fases con onda de sombra anunciada, en Arcade y Boss Rush.
+- 🎒 **Mochila:** 12 espacios, botín de enemigos y 4 objetos con bonos de ataque y defensa, guardados con la partida.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_lava.jpg" width="250" loading="lazy" alt="Freedom Knight: mapa de fuego con lava por shader"><br><sub>🌋 Capítulo 3: lava por shader</sub> | <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_guardian.jpg" width="250" loading="lazy" alt="Freedom Knight: Guardián de las Sombras"><br><sub>👻 Guardián de las Sombras</sub> | <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="250" loading="lazy" alt="Freedom Knight: mochila y equipamiento"><br><sub>🎒 Mochila y equipamiento</sub> |
+
+<p align="center">
+<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="420" loading="lazy" alt="Video narrado de Freedom Knight"></a><br>
+<sub>▶ Ver el video narrado de Freedom Knight (12:13)</sub>
+</p>
+
+---
+
+### 🏫 Politécnico Open World — Aviso de ataque en el HUD
+
+**Juego de equipo en Kotlin Multiplatform** · [Repositorio](https://github.com/gabrielhuav/PolitecnicoOpenWorld) · [Ficha](proyectos/Gera120312/politecnico-open-world/README.md)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white)
+![KMP](https://img.shields.io/badge/Kotlin_Multiplatform-Android-7F52FF)
+![Android](https://img.shields.io/badge/Android-API%2037-3DDC84?logo=android&logoColor=white)
+
+Una corrección pequeña documentada de principio a fin, del issue a la fusión:
+
+- 🐞 **Problema:** el HUD del modo historia decía «mantén Y», pero **B** ataca y Y abre el menú.
+- ✅ **Corrección:** textos en español e inglés · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161).
+- 🧪 **Calidad:** issue en el fork, matriz de QA, build, pruebas y detekt, y revisión aprobatoria de @EsaulTellez.
+
+<p align="center">
+<img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="420" loading="lazy" alt="POW: el HUD ahora dice pulsa B para atacar"><br>
+<sub>✅ El HUD ahora dice «pulsa B para atacar»</sub>
+</p>
+
+---
+
+### 🗼 Torre Pixel — plataformas controlado al inclinar el celular
+
+**Juego individual en Flutter + Flame, para Android** · [Repositorio](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel) · [Ficha](proyectos/Gera120312/torre-pixel/README.md)
+
+![Flutter](https://img.shields.io/badge/Flutter-3.47-02569B?logo=flutter&logoColor=white)
+![Flame](https://img.shields.io/badge/Flame-1.38-FF6F00)
+![Android](https://img.shields.io/badge/Android-16-3DDC84?logo=android&logoColor=white)
+
+Sube por una torre que llega al espacio inclinando el celular. Todo es mío:
+
+- 📱 **Control con acelerómetro**, con filtro paso bajo y zona muerta.
+- 🧱 **4 tipos de plataforma:** pasto, metal que se mueve, madera que se rompe y resortes.
+- 🦇 **Dificultad creciente:** murciélagos desde los 150 m y un cielo que pasa del día al espacio.
+- 🛍️ **Tienda de monedas** con 7 aspectos, récord y vibración.
+- 🎨 **Pixel art dibujado en código**, sin archivos de imagen. Incluye el código fuente completo.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="170" loading="lazy" alt="Torre Pixel: tienda de aspectos"><br><sub>🛍️ Tienda de aspectos</sub> | <img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="170" loading="lazy" alt="Torre Pixel: murciélago y resorte"><br><sub>🦇 Murciélago y resorte</sub> | <img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="170" loading="lazy" alt="Torre Pixel: nuevo récord"><br><sub>🏆 Nuevo récord</sub> |
+
+<p align="center">
+<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="420" loading="lazy" alt="Video narrado de Torre Pixel"></a><br>
+<sub>▶ Ver el video narrado de Torre Pixel (2:34)</sub>
+</p>
 
 </details>
 

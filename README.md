@@ -40,33 +40,84 @@ Course materials and student portfolio for **Native Mobile Application Developme
 </details>
 
 <details>
-<summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
+<summary><b>Gera120312</b> · ⚔️ Freedom Knight · 🏫 POW · 🗼 Torre Pixel</summary>
 <br>
 
-**Individual work** · contributions to two team games and one game of my own · tested on a physical Android phone (OPPO CPH2791, Android 16).
+**Individual work:** contributions to two team games and one game of my own, tested on a physical Android phone (OPPO CPH2791, Android 16).
 
-| Project | What is submitted | Page |
-|---|---|---|
-| ⚔️ **Freedom Knight**<br><sub>Godot 4.6.3 · team game</sub> | **Story Mode** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), merged through [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12)<br>• 3 chapters with dialogue, the ally Aldric and new goblin enemies<br>• gold, two shops and a potion bag<br>• bosses Grukk, Shadow Guardian and the dragon Ascuarión<br>• fire map with shader-animated lava and an intro *Skip* fix<br><br>**Shadow Guardian and inventory** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), merged through [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)<br>• two-phase boss with a telegraphed shadow wave (Arcade and Boss Rush)<br>• 12-slot backpack, enemy loot and 4 items with attack/defense bonuses<br>• inventory saved with the game<br><br>▶ [Narrated video (12:13)](https://youtu.be/pWk3d_x1iHk) | [Open](proyectos/Gera120312/freedom-knight/README.md) |
-| 🏫 **Politécnico Open World**<br><sub>Android/KMP · team game</sub> | **HUD attack hint** · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)<br>• the HUD said “hold Y”, but **B** attacks and Y opens the menu<br>• corrected the Spanish and English strings<br>• issue, QA matrix and approving review by @EsaulTellez | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
-| 🗼 **Torre Pixel**<br><sub>Flutter + Flame · individual</sub> | **Tilt-controlled pixel-art platformer**, full source code<br>• accelerometer control with low-pass filter and dead zone<br>• 4 platform types, bats, and a sky that turns from day to space<br>• coin shop with 7 skins, high score and haptics<br>• all sprites drawn in code<br><br>▶ [Narrated video (2:34)](https://youtu.be/3xWv-lUZhpg) | [Open](proyectos/Gera120312/torre-pixel/README.md) |
+### ⚔️ Freedom Knight — Story Mode, Shadow Guardian and inventory
 
-<table>
-<tr>
-<td align="center" width="33%">
-<a href="https://youtu.be/pWk3d_x1iHk"><img src="proyectos/Gera120312/freedom-knight/docs/img/portada.jpg" width="280" loading="lazy" alt="Freedom Knight: Shadow Guardian fight in Story Mode"></a><br>
-<b>⚔️ Freedom Knight</b><br><sub>Shadow Guardian fight in Story Mode · ▶ watch the video</sub>
-</td>
-<td align="center" width="33%">
-<a href="proyectos/Gera120312/politecnico-open-world/README.md"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="280" loading="lazy" alt="POW: HUD now says press B to attack"></a><br>
-<b>🏫 Politécnico Open World</b><br><sub>Corrected hint: “press B to attack”</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://youtu.be/3xWv-lUZhpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/portada.jpg" width="280" loading="lazy" alt="Torre Pixel: skin shop, climb and new high score"></a><br>
-<b>🗼 Torre Pixel</b><br><sub>Skin shop, tilt-controlled climb and new high score · ▶ watch the video</sub>
-</td>
-</tr>
-</table>
+**Godot team action game for Android** · [Repository](https://github.com/gabrielhuav/Freedom-Knight) · [Project page](proyectos/Gera120312/freedom-knight/README.md)
+
+![Godot](https://img.shields.io/badge/Godot-4.6.3-478CBF?logo=godotengine&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-shader-355570)
+![Android](https://img.shields.io/badge/Android-Google%20Play-3DDC84?logo=android&logoColor=white)
+
+A knight fights hordes across three chapters. I built two features that are now in `main`:
+
+- 📖 **Story Mode** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), merged through [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12): 3 chapters with dialogue, an intro cinematic and the ally Aldric.
+- 👺 **New enemies and bosses:** animated goblins, Grukk, the Shadow Guardian and the dragon Ascuarión, who calls reinforcements at half health.
+- 🪙 **Economy:** gold from every enemy, two shops and a potion bag.
+- 🌋 **Fire map:** lava drawn with a custom shader (soft edges, glow and embers) and invisible walls around it.
+- 👻 **Shadow Guardian and inventory** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), merged through [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2): a two-phase boss with a telegraphed shadow wave in Arcade and Boss Rush.
+- 🎒 **Backpack:** 12 slots, enemy loot and 4 items with attack/defense bonuses, saved with the game.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_lava.jpg" width="250" loading="lazy" alt="Freedom Knight fire map with shader lava"><br><sub>🌋 Chapter 3: shader lava</sub> | <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_guardian.jpg" width="250" loading="lazy" alt="Freedom Knight Shadow Guardian"><br><sub>👻 Shadow Guardian</sub> | <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="250" loading="lazy" alt="Freedom Knight backpack and equipment"><br><sub>🎒 Backpack and equipment</sub> |
+
+<p align="center">
+<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="420" loading="lazy" alt="Freedom Knight narrated video"></a><br>
+<sub>▶ Watch the narrated Freedom Knight video (12:13)</sub>
+</p>
+
+---
+
+### 🏫 Politécnico Open World — HUD attack hint
+
+**Kotlin Multiplatform team game** · [Repository](https://github.com/gabrielhuav/PolitecnicoOpenWorld) · [Project page](proyectos/Gera120312/politecnico-open-world/README.md)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white)
+![KMP](https://img.shields.io/badge/Kotlin_Multiplatform-Android-7F52FF)
+![Android](https://img.shields.io/badge/Android-API%2037-3DDC84?logo=android&logoColor=white)
+
+A small fix tracked end to end, from issue to merge:
+
+- 🐞 **Problem:** the story HUD said “hold Y”, but **B** attacks and Y opens the menu.
+- ✅ **Fix:** corrected the Spanish and English strings · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161).
+- 🧪 **Quality:** fork issue, QA matrix, local build, tests and detekt, plus an approving review by @EsaulTellez.
+
+<p align="center">
+<img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="420" loading="lazy" alt="POW HUD now says press B to attack"><br>
+<sub>✅ The HUD now says “press B to attack”</sub>
+</p>
+
+---
+
+### 🗼 Torre Pixel — tilt-controlled platformer
+
+**Individual Flutter + Flame game for Android** · [Repository](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel) · [Project page](proyectos/Gera120312/torre-pixel/README.md)
+
+![Flutter](https://img.shields.io/badge/Flutter-3.47-02569B?logo=flutter&logoColor=white)
+![Flame](https://img.shields.io/badge/Flame-1.38-FF6F00)
+![Android](https://img.shields.io/badge/Android-16-3DDC84?logo=android&logoColor=white)
+
+Climb a tower that reaches space by tilting the phone. Everything is mine:
+
+- 📱 **Accelerometer control** with a low-pass filter and a dead zone.
+- 🧱 **4 platform types:** grass, moving metal, breakable wood and springs.
+- 🦇 **Rising difficulty:** bats from 150 m and a sky that turns from day to space.
+- 🛍️ **Coin shop** with 7 skins, high score and haptics.
+- 🎨 **Pixel art drawn in code**, with no image files. Full source code included.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="170" loading="lazy" alt="Torre Pixel skin shop"><br><sub>🛍️ Skin shop</sub> | <img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="170" loading="lazy" alt="Torre Pixel bat and spring"><br><sub>🦇 Bat and spring</sub> | <img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="170" loading="lazy" alt="Torre Pixel new high score"><br><sub>🏆 New high score</sub> |
+
+<p align="center">
+<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="420" loading="lazy" alt="Torre Pixel narrated video"></a><br>
+<sub>▶ Watch the narrated Torre Pixel video (2:34)</sub>
+</p>
 
 </details>
 
