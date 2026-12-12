@@ -43,19 +43,28 @@ Course materials and student portfolio for **Native Mobile Application Developme
 <summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
 <br>
 
-Individual work: contributions to two team games and one game of my own, tested on a physical Android phone (OPPO CPH2791, Android 16).
+**Individual work** · contributions to two team games and one game of my own · tested on a physical Android phone (OPPO CPH2791, Android 16).
 
-| Project | What is submitted | Evidence | Page |
-|---|---|---|---|
-| **Freedom Knight**<br><sub>Godot 4.6.3 · team game</sub> | **Story Mode** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), merged through [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12)<br>• 3 chapters with dialogue, the ally Aldric and new goblin enemies<br>• gold, two shops and a potion bag<br>• bosses Grukk, Shadow Guardian and the dragon Ascuarión<br>• fire map with shader-animated lava and an intro *Skip* fix<br><br>**Shadow Guardian and inventory** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), merged through [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)<br>• two-phase boss with a telegraphed shadow wave (Arcade and Boss Rush)<br>• 12-slot backpack, enemy loot and 4 items with attack/defense bonuses<br>• inventory saved with the game | [▶ Video](https://youtu.be/pWk3d_x1iHk)<br>17 screenshots | [Open](proyectos/Gera120312/freedom-knight/README.md) |
-| **Politécnico Open World**<br><sub>Android/KMP · team game</sub> | **HUD attack hint** · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)<br>• the HUD said "hold Y", but **B** attacks and Y opens the menu<br>• corrected the Spanish and English strings<br>• issue, QA matrix and approving review by @EsaulTellez | Before/after screenshots | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
-| **Torre Pixel**<br><sub>Flutter + Flame · individual</sub> | **Tilt-controlled pixel-art platformer**, full source code<br>• accelerometer control with low-pass filter and dead zone<br>• 4 platform types, bats, and a sky that turns from day to space<br>• coin shop with 7 skins, high score and haptics<br>• all sprites drawn in code | [▶ Video](https://youtu.be/3xWv-lUZhpg)<br>10 screenshots | [Open](proyectos/Gera120312/torre-pixel/README.md) |
+| Project | What is submitted | Page |
+|---|---|---|
+| ⚔️ **Freedom Knight**<br><sub>Godot 4.6.3 · team game</sub> | **Story Mode** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), merged through [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12)<br>• 3 chapters with dialogue, the ally Aldric and new goblin enemies<br>• gold, two shops and a potion bag<br>• bosses Grukk, Shadow Guardian and the dragon Ascuarión<br>• fire map with shader-animated lava and an intro *Skip* fix<br><br>**Shadow Guardian and inventory** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), merged through [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2)<br>• two-phase boss with a telegraphed shadow wave (Arcade and Boss Rush)<br>• 12-slot backpack, enemy loot and 4 items with attack/defense bonuses<br>• inventory saved with the game<br><br>▶ [Narrated video (12:13)](https://youtu.be/pWk3d_x1iHk) | [Open](proyectos/Gera120312/freedom-knight/README.md) |
+| 🏫 **Politécnico Open World**<br><sub>Android/KMP · team game</sub> | **HUD attack hint** · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)<br>• the HUD said “hold Y”, but **B** attacks and Y opens the menu<br>• corrected the Spanish and English strings<br>• issue, QA matrix and approving review by @EsaulTellez | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
+| 🗼 **Torre Pixel**<br><sub>Flutter + Flame · individual</sub> | **Tilt-controlled pixel-art platformer**, full source code<br>• accelerometer control with low-pass filter and dead zone<br>• 4 platform types, bats, and a sky that turns from day to space<br>• coin shop with 7 skins, high score and haptics<br>• all sprites drawn in code<br><br>▶ [Narrated video (2:34)](https://youtu.be/3xWv-lUZhpg) | [Open](proyectos/Gera120312/torre-pixel/README.md) |
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="260" loading="lazy" alt="Freedom Knight narrated video"></a><br>▶ <b>Freedom Knight</b> · narrated video (12:13)</td>
-<td align="center" width="33%"><a href="proyectos/Gera120312/politecnico-open-world/README.md"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/miniatura.jpg" width="260" loading="lazy" alt="POW: corrected HUD hint"></a><br><b>POW</b> · HUD after the fix</td>
-<td align="center" width="33%"><a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="260" loading="lazy" alt="Torre Pixel narrated video"></a><br>▶ <b>Torre Pixel</b> · narrated video (2:34)</td>
+<td align="center" width="33%">
+<a href="https://youtu.be/pWk3d_x1iHk"><img src="proyectos/Gera120312/freedom-knight/docs/img/portada.jpg" width="280" loading="lazy" alt="Freedom Knight: Shadow Guardian fight in Story Mode"></a><br>
+<b>⚔️ Freedom Knight</b><br><sub>Shadow Guardian fight in Story Mode · ▶ watch the video</sub>
+</td>
+<td align="center" width="33%">
+<a href="proyectos/Gera120312/politecnico-open-world/README.md"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="280" loading="lazy" alt="POW: HUD now says press B to attack"></a><br>
+<b>🏫 Politécnico Open World</b><br><sub>Corrected hint: “press B to attack”</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://youtu.be/3xWv-lUZhpg"><img src="proyectos/Gera120312/torre-pixel/docs/img/portada.jpg" width="280" loading="lazy" alt="Torre Pixel: skin shop, climb and new high score"></a><br>
+<b>🗼 Torre Pixel</b><br><sub>Skin shop, tilt-controlled climb and new high score · ▶ watch the video</sub>
+</td>
 </tr>
 </table>
 
