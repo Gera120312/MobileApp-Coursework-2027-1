@@ -43,81 +43,107 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 <summary><b>Gera120312</b> · ⚔️ Freedom Knight · 🏫 POW · 🗼 Torre Pixel</summary>
 <br>
 
-**Trabajo individual:** aportaciones a dos juegos de equipo y un juego propio, probados en un celular Android físico (OPPO CPH2791, Android 16).
+<p align="center"><img src="proyectos/Gera120312/docs/img/banner.svg" width="100%" alt="Gera120312 · portafolio DAMN 2027-1"></p>
+<p align="center"><img src="https://img.shields.io/badge/Proyectos-3-7B4BC4?style=for-the-badge" alt="Proyectos: 3"> <img src="https://img.shields.io/badge/Aportaciones%20fusionadas-3-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Aportaciones fusionadas: 3"> <img src="https://img.shields.io/badge/Videos%20narrados-2-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Videos narrados: 2"> <img src="https://img.shields.io/badge/Probado%20en-Android%20físico-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Probado en: Android físico"></p>
+<p align="center"><b>Trabajo individual</b> · dos juegos de equipo y un juego propio, todos probados en un celular OPPO CPH2791 (Android 16).</p>
+<br>
 
-### ⚔️ Freedom Knight — Modo Historia, Guardián de las Sombras e inventario
+<h3 align="center">⚔️ Freedom Knight</h3>
+<p align="center"><sub>Juego de acción en equipo hecho en Godot, para Android · <a href="https://github.com/gabrielhuav/Freedom-Knight">Repositorio</a> · <a href="proyectos/Gera120312/freedom-knight/README.md">Ficha</a></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Godot-4.6.3-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot: 4.6.3"> <img src="https://img.shields.io/badge/GDScript-shader-355570?style=for-the-badge" alt="GDScript: shader"> <img src="https://img.shields.io/badge/Android-Google%20Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android: Google Play"></p>
 
-**Juego de acción en equipo hecho en Godot, para Android** · [Repositorio](https://github.com/gabrielhuav/Freedom-Knight) · [Ficha](proyectos/Gera120312/freedom-knight/README.md)
+<table align="center">
+<tr>
+<td width="320" align="center" valign="middle">
+<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="300" loading="lazy" alt="Video narrado de Freedom Knight"></a>
+<br>
+<sub>▶️ <a href="https://youtu.be/pWk3d_x1iHk"><b>Ver el video narrado (12:13)</b></a></sub>
+</td>
+<td valign="middle">
+<sub>Juego de acción 2D · Godot 4.6.3 · GDScript · versión publicada en Google Play</sub>
+<br><br>
+Hice el <b>Modo Historia</b> del juego y un <b>sistema de progresión</b>: un jefe intermedio, botín de enemigos y un inventario con equipamiento. Las dos funciones ya están en <code>main</code>.
+<br><br>
+<b>29 commits · +5,045 líneas · 61 archivos · 2 funciones integradas</b>
+</td>
+</tr>
+</table>
+<br>
 
-![Godot](https://img.shields.io/badge/Godot-4.6.3-478CBF?logo=godotengine&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-shader-355570)
-![Android](https://img.shields.io/badge/Android-Google%20Play-3DDC84?logo=android&logoColor=white)
+<h4 align="center">📖 Modo Historia</h4>
+<p align="center"><a href="https://github.com/gabrielhuav/Freedom-Knight/pull/10"><img src="https://img.shields.io/badge/Pull%20request-%2310-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #10"></a> → <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/12"><img src="https://img.shields.io/badge/Merged%20in-%2312-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Merged in: #12"></a></p>
 
-Un caballero enfrenta hordas a lo largo de tres capítulos. Hice dos funciones que ya están en `main`:
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg" width="280" loading="lazy" alt="Capítulo 1: el aliado Aldric guía al caballero"><br><sub>Capítulo 1: el aliado Aldric guía al caballero</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_lava.jpg" width="280" loading="lazy" alt="Capítulo 3: mapa de fuego con lava por shader"><br><sub>Capítulo 3: mapa de fuego con lava por shader</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg" width="280" loading="lazy" alt="Jefe final: el dragón Ascuarión"><br><sub>Jefe final: el dragón Ascuarión</sub></td></tr></table>
 
-- 📖 **Modo Historia** · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10), integrado en el [PR #12](https://github.com/gabrielhuav/Freedom-Knight/pull/12): 3 capítulos con diálogos, cinemática inicial y el aliado Aldric.
-- 👺 **Nuevos enemigos y jefes:** duendes animados, Grukk, el Guardián de las Sombras y el dragón Ascuarión, que pide refuerzos a mitad de vida.
-- 🪙 **Economía:** oro por cada enemigo, dos tiendas y bolsa de pociones.
-- 🌋 **Mapa de fuego:** lava dibujada con un shader propio (bordes suaves, brillo y brasas) y muros invisibles alrededor.
-- 👻 **Guardián de las Sombras e inventario** · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6), integrado en el [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2): jefe de dos fases con onda de sombra anunciada, en Arcade y Boss Rush.
-- 🎒 **Mochila:** 12 espacios, botín de enemigos y 4 objetos con bonos de ataque y defensa, guardados con la partida.
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Tres capítulos con cinemática inicial, diálogos y objetivos: <i>La aldea en ruinas</i>, <i>Las Tierras Oscuras</i> y <i>Las Tierras de Fuego</i>. El aliado Aldric guía al jugador, los duendes animados llegan por oleadas y cada capítulo termina con un jefe: Grukk, el Guardián de las Sombras y el dragón Ascuarión, que pide refuerzos a mitad de vida. Cada enemigo suelta <b>oro</b> para comprar pociones en dos tiendas. El mapa de fuego dibuja la lava con un <b>shader propio</b> (bordes suaves, brillo y brasas) en lugar de cuadros. También arreglé el botón <i>Saltar</i> de la cinemática.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>Antes, Freedom Knight no tenía historia, solo rondas de Arcade, Boss Rush y multijugador. El Modo Historia le da al jugador objetivos, un motivo para seguir jugando y progreso guardado por capítulo. El oro y las pociones agregan una decisión antes de cada pelea, y el shader convierte un mapa cuadriculado en una de las escenas más llamativas del juego.</td>
+</tr>
+</table>
+<br>
 
-| | | |
-|:---:|:---:|:---:|
-| <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_lava.jpg" width="250" loading="lazy" alt="Freedom Knight: mapa de fuego con lava por shader"><br><sub>🌋 Capítulo 3: lava por shader</sub> | <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_guardian.jpg" width="250" loading="lazy" alt="Freedom Knight: Guardián de las Sombras"><br><sub>👻 Guardián de las Sombras</sub> | <img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="250" loading="lazy" alt="Freedom Knight: mochila y equipamiento"><br><sub>🎒 Mochila y equipamiento</sub> |
+<h4 align="center">👻 Guardián de las Sombras e inventario</h4>
+<p align="center"><a href="https://github.com/gabrielhuav/Freedom-Knight/pull/6"><img src="https://img.shields.io/badge/Pull%20request-%236-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #6"></a> → <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/2"><img src="https://img.shields.io/badge/Merged%20in-%232-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Merged in: #2"></a></p>
 
-<p align="center">
-<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="420" loading="lazy" alt="Video narrado de Freedom Knight"></a><br>
-<sub>▶ Ver el video narrado de Freedom Knight (12:13)</sub>
-</p>
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_guardian.jpg" width="280" loading="lazy" alt="Guardián de las Sombras, jefe de dos fases"><br><sub>Guardián de las Sombras, jefe de dos fases</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_botin.jpg" width="280" loading="lazy" alt="Equipo que sueltan los enemigos"><br><sub>Equipo que sueltan los enemigos</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="280" loading="lazy" alt="Mochila de 12 espacios con objetos equipados"><br><sub>Mochila de 12 espacios con objetos equipados</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Un <b>jefe de dos fases</b> con su propia hoja de sprites animada y una onda de sombra que se anuncia antes de golpear, agregado a Arcade y Boss Rush. Ahora los enemigos sueltan <b>equipo</b> que el caballero guarda en una <b>mochila de 12 espacios</b> (tecla <b>I</b> o botón en pantalla). Cuatro objetos, dos espadas y dos armaduras, suben el ataque o la defensa al equiparse, y el inventario se guarda con la partida. El botín está desactivado en multijugador hasta poder sincronizarlo.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>Derrotar enemigos antes solo daba puntos. El botín premia cada pelea, el equipo hace más fuerte al caballero con el tiempo y el Guardián le da a Arcade un reto real a mitad de partida. Se integró a través del PR #2, que conserva mis 25 commits.</td>
+</tr>
+</table>
+<br>
 
 ---
 
-### 🏫 Politécnico Open World — Aviso de ataque en el HUD
+<h3 align="center">🏫 Politécnico Open World</h3>
+<p align="center"><sub>Juego de equipo en Kotlin Multiplatform · <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld">Repositorio</a> · <a href="proyectos/Gera120312/politecnico-open-world/README.md">Ficha</a></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin: Multiplatform"> <img src="https://img.shields.io/badge/Android-API%2037-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: API 37"> <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161"><img src="https://img.shields.io/badge/Pull%20request-%23161-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #161"></a></p>
 
-**Juego de equipo en Kotlin Multiplatform** · [Repositorio](https://github.com/gabrielhuav/PolitecnicoOpenWorld) · [Ficha](proyectos/Gera120312/politecnico-open-world/README.md)
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="420" loading="lazy" alt="Antes: el HUD decía «mantén Y» para atacar"><br><sub>Antes: el HUD decía «mantén Y» para atacar</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="420" loading="lazy" alt="Después: «pulsa B para atacar»"><br><sub>Después: «pulsa B para atacar»</sub></td></tr></table>
 
-![Kotlin](https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white)
-![KMP](https://img.shields.io/badge/Kotlin_Multiplatform-Android-7F52FF)
-![Android](https://img.shields.io/badge/Android-API%2037-3DDC84?logo=android&logoColor=white)
-
-Una corrección pequeña documentada de principio a fin, del issue a la fusión:
-
-- 🐞 **Problema:** el HUD del modo historia decía «mantén Y», pero **B** ataca y Y abre el menú.
-- ✅ **Corrección:** textos en español e inglés · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161).
-- 🧪 **Calidad:** issue en el fork, matriz de QA, build, pruebas y detekt, y revisión aprobatoria de @EsaulTellez.
-
-<p align="center">
-<img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="420" loading="lazy" alt="POW: el HUD ahora dice pulsa B para atacar"><br>
-<sub>✅ El HUD ahora dice «pulsa B para atacar»</sub>
-</p>
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Mi commit <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/812a945"><code>812a945</code></a> corrige el aviso de ataque en los recursos de texto en español e inglés. Lo documenté de principio a fin: issue en el fork, rama, matriz de QA con 6 casos, build, pruebas, revisión de nombres KMP y detekt, y revisión aprobatoria de @EsaulTellez. Después el profesor amplió el PR con avisos según el contexto, pruebas instrumentadas y un ajuste de CI antes de fusionarlo.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>En el modo historia el HUD decía que había que <b>mantener Y</b> para atacar, pero Y abre el menú y <b>B</b> ataca, así que un jugador nuevo no podía pelear. Ahora el aviso coincide con el control real en los dos idiomas.</td>
+</tr>
+</table>
+<br>
 
 ---
 
-### 🗼 Torre Pixel — plataformas controlado al inclinar el celular
+<h3 align="center">🗼 Torre Pixel</h3>
+<p align="center"><sub>Juego individual en Flutter + Flame, para Android · <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel">Repositorio</a> · <a href="proyectos/Gera120312/torre-pixel/README.md">Ficha</a></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Flutter-3.47-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter: 3.47"> <img src="https://img.shields.io/badge/Flame-1.38-FF6F00?style=for-the-badge" alt="Flame: 1.38"> <img src="https://img.shields.io/badge/Sensor-accelerometer-8E44AD?style=for-the-badge" alt="Sensor: accelerometer"> <img src="https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: 16"></p>
 
-**Juego individual en Flutter + Flame, para Android** · [Repositorio](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel) · [Ficha](proyectos/Gera120312/torre-pixel/README.md)
+<table align="center">
+<tr>
+<td width="320" align="center" valign="middle">
+<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="300" loading="lazy" alt="Video narrado de Torre Pixel"></a>
+<br>
+<sub>▶️ <a href="https://youtu.be/3xWv-lUZhpg"><b>Ver el video narrado (2:34)</b></a></sub>
+</td>
+<td valign="middle">
+<sub>Plataformas vertical · Flutter 3.47 · Flame · sensors_plus · shared_preferences</sub>
+<br><br>
+Un juego de plataformas en pixel art que se controla <b>inclinando el celular</b>. El personaje salta solo y el jugador lo guía por una torre que llega al espacio. El diseño, el código, el arte y las pruebas son míos.
+<br><br>
+<b>1,921 líneas de Dart · 7 aspectos · 4 tipos de plataforma · sprites dibujados en código</b>
+</td>
+</tr>
+</table>
+<br>
 
-![Flutter](https://img.shields.io/badge/Flutter-3.47-02569B?logo=flutter&logoColor=white)
-![Flame](https://img.shields.io/badge/Flame-1.38-FF6F00)
-![Android](https://img.shields.io/badge/Android-16-3DDC84?logo=android&logoColor=white)
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="200" loading="lazy" alt="Tienda de aspectos"><br><sub>Tienda de aspectos</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="200" loading="lazy" alt="Murciélago y resorte a 150 m"><br><sub>Murciélago y resorte a 150 m</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="200" loading="lazy" alt="Nuevo récord"><br><sub>Nuevo récord</sub></td></tr></table>
 
-Sube por una torre que llega al espacio inclinando el celular. Todo es mío:
-
-- 📱 **Control con acelerómetro**, con filtro paso bajo y zona muerta.
-- 🧱 **4 tipos de plataforma:** pasto, metal que se mueve, madera que se rompe y resortes.
-- 🦇 **Dificultad creciente:** murciélagos desde los 150 m y un cielo que pasa del día al espacio.
-- 🛍️ **Tienda de monedas** con 7 aspectos, récord y vibración.
-- 🎨 **Pixel art dibujado en código**, sin archivos de imagen. Incluye el código fuente completo.
-
-| | | |
-|:---:|:---:|:---:|
-| <img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="170" loading="lazy" alt="Torre Pixel: tienda de aspectos"><br><sub>🛍️ Tienda de aspectos</sub> | <img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="170" loading="lazy" alt="Torre Pixel: murciélago y resorte"><br><sub>🦇 Murciélago y resorte</sub> | <img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="170" loading="lazy" alt="Torre Pixel: nuevo récord"><br><sub>🏆 Nuevo récord</sub> |
-
-<p align="center">
-<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="420" loading="lazy" alt="Video narrado de Torre Pixel"></a><br>
-<sub>▶ Ver el video narrado de Torre Pixel (2:34)</sub>
-</p>
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ Qué agregué</b><br><br>Control con acelerómetro con <b>filtro paso bajo</b> y <b>zona muerta</b>, paso de un lado de la pantalla al otro y saltos automáticos. Cuatro plataformas (pasto, metal que se mueve, madera que se rompe y resortes), murciélagos desde los 150 m, dificultad creciente y un cielo que pasa del día al atardecer y al espacio. Una tienda vende 7 aspectos; las monedas, los aspectos y el récord se guardan con <code>shared_preferences</code>. Vibración y pausa automática cuando la app pasa a segundo plano.</td>
+<td width="50%" valign="top"><b>🎯 Por qué importa</b><br><br>Aplica los temas de sensores de la Unidad IV a un juego completo: el filtro y la zona muerta hacen que inclinar el celular se sienta suave y no tembloroso. Cada sprite se dibuja en código a partir de matrices de píxeles, así que el juego no necesita imágenes de sprites y su código fuente completo está incluido aquí.</td>
+</tr>
+</table>
 
 </details>
 
